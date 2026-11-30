@@ -1,0 +1,14 @@
+#!/bin/bash
+#SBATCH -J lscpu
+#SBATCH -N 1
+#SBATCH -n 1
+#SBATCH --exclusive
+#SBATCH -t 00:05:00
+#SBATCH -o %x.%j.out
+
+# lscpu de um nó de computação (entrega do trabalho).
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+lscpu
+echo "Fim:    $(date)"

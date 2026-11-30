@@ -1,0 +1,165 @@
+Início: Mon Nov 30 14:18:34 -03 2026
+Job:    48811
+Nós:    atlantica04
+Config: 1 nó(s), NP=2 processos
+== Repetição 1
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.657 s
+Tempo de distribuição:  0.170 s
+Tempo de cálculo:       129.055 s   (rank 0)
+Tempo de coleta:        0.067 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.949 s
+Cálculo mínimo/máximo entre processos: 128.494 s / 129.055 s
+Cálculo do processo 0: 129.055 s
+Cálculo do processo 1: 128.494 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.658 s
+Tempo de distribuição:  0.173 s
+Tempo de cálculo:       129.025 s   (rank 0)
+Tempo de coleta:        0.064 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.920 s
+Cálculo mínimo/máximo entre processos: 128.473 s / 129.025 s
+Cálculo do processo 0: 129.025 s
+Cálculo do processo 1: 128.473 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.666 s
+Tempo de distribuição:  0.170 s
+Tempo de cálculo:       128.975 s   (rank 0)
+Tempo de coleta:        0.064 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.876 s
+Cálculo mínimo/máximo entre processos: 128.434 s / 128.975 s
+Cálculo do processo 0: 128.975 s
+Cálculo do processo 1: 128.434 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.660 s
+Tempo de distribuição:  0.170 s
+Tempo de cálculo:       128.948 s   (rank 0)
+Tempo de coleta:        0.066 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.844 s
+Cálculo mínimo/máximo entre processos: 128.537 s / 128.948 s
+Cálculo do processo 0: 128.948 s
+Cálculo do processo 1: 128.537 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.665 s
+Tempo de distribuição:  0.170 s
+Tempo de cálculo:       128.867 s   (rank 0)
+Tempo de coleta:        0.066 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.769 s
+Cálculo mínimo/máximo entre processos: 128.368 s / 128.867 s
+Cálculo do processo 0: 128.867 s
+Cálculo do processo 1: 128.368 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.666 s
+Tempo de distribuição:  0.171 s
+Tempo de cálculo:       129.980 s   (rank 0)
+Tempo de coleta:        0.065 s   (inclui a espera pelo processo mais lento)
+Tempo total:            130.881 s
+Cálculo mínimo/máximo entre processos: 129.025 s / 129.980 s
+Cálculo do processo 0: 129.980 s
+Cálculo do processo 1: 129.025 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.659 s
+Tempo de distribuição:  0.171 s
+Tempo de cálculo:       128.963 s   (rank 0)
+Tempo de coleta:        0.065 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.857 s
+Cálculo mínimo/máximo entre processos: 128.332 s / 128.963 s
+Cálculo do processo 0: 128.963 s
+Cálculo do processo 1: 128.332 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.661 s
+Tempo de distribuição:  0.170 s
+Tempo de cálculo:       129.009 s   (rank 0)
+Tempo de coleta:        0.065 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.905 s
+Cálculo mínimo/máximo entre processos: 128.402 s / 129.009 s
+Cálculo do processo 0: 129.009 s
+Cálculo do processo 1: 128.402 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.658 s
+Tempo de distribuição:  0.171 s
+Tempo de cálculo:       128.965 s   (rank 0)
+Tempo de coleta:        0.065 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.858 s
+Cálculo mínimo/máximo entre processos: 128.327 s / 128.965 s
+Cálculo do processo 0: 128.965 s
+Cálculo do processo 1: 128.327 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=2, host(rank 0)=atlantica04
+Tempo de geração:       0.659 s
+Tempo de distribuição:  0.169 s
+Tempo de cálculo:       128.918 s   (rank 0)
+Tempo de coleta:        0.067 s   (inclui a espera pelo processo mais lento)
+Tempo total:            129.813 s
+Cálculo mínimo/máximo entre processos: 128.338 s / 128.918 s
+Cálculo do processo 0: 128.918 s
+Cálculo do processo 1: 128.338 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Mon Nov 30 14:40:16 -03 2026

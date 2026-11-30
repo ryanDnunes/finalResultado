@@ -1,0 +1,38 @@
+#!/bin/bash
+#SBATCH -J paralelo
+#SBATCH --export=ALL
+#SBATCH --no-requeue
+#SBATCH --exclusive
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+# Medição da versão paralela: 10 repetições com N = 5000, nós exclusivos.
+# Compilar antes, no frontend (ver README.md), e submeter com -N, --ntasks-per-node
+# e, se precisar, NP (total de processos do mpirun; padrão = SLURM_NTASKS):
+#
+#   sbatch -J par_1x2  -N 1 --ntasks-per-node=2  paralelo.job
+#   sbatch -J par_1x4  -N 1 --ntasks-per-node=4  paralelo.job
+#   sbatch -J par_1x6  -N 1 --ntasks-per-node=6  paralelo.job
+#   sbatch -J par_1x8  -N 1 --ntasks-per-node=8  paralelo.job
+#   sbatch -J par_2x8  -N 2 --ntasks-per-node=8  paralelo.job
+#   sbatch -J par_4x8  -N 4 --ntasks-per-node=8  paralelo.job
+#   sbatch -J par_2x4  -N 2 --ntasks-per-node=4  paralelo.job
+#   sbatch -J par_4x2  -N 4 --ntasks-per-node=2  paralelo.job
+#   sbatch -J par_1x16 -N 1 --ntasks-per-node=16 paralelo.job
+#   sbatch -J par_1x32 -N 1 --ntasks-per-node=16 --export=ALL,NP=32 paralelo.job
+
+NP=${NP:-$SLURM_NTASKS}
+OVERSUB=""
+if [ "$NP" -gt "$SLURM_NTASKS" ]; then OVERSUB="--oversubscribe"; fi
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+echo "Config: $SLURM_JOB_NUM_NODES nó(s), NP=$NP processos"
+
+for r in $(seq 1 10); do
+  echo "== Repetição $r"
+  mpirun $OVERSUB -np $NP ./paralelo
+done
+
+echo "Fim:    $(date)"
